@@ -3,7 +3,7 @@
 <details>
 <summary><b>⚠️ READ THIS FIRST BEFORE HATING PLS!!!</b> </summary>
 
-If you’re curious about why I engage in "yumeship" with Pip, please read this. I love Pip—both the original version and the Hellpark version. And yes, I know I’m 20, but **MY OC IS NOT ME** and **IS NOT A YUMESONA**; he is a completely different person, and he’s the same age as Pip. **WE ARE NOT THE SAME**—please don’t compare us. **MY OC IS MALE, AND I AM FEMALE**.
+If you’re curious about why I engage in "yumeship" with Pip, please read this. I love Pip—both the original version and the Hellpark version. And yes, I know I’m 20, but **MY OC IS NOT ME** and **IS NOT A YUMESONA**; he is a completely different person, and he’s the same age as Pip. **WE ARE NOT THE SAME**—please don’t compare us. **MY OC IS MALE, AND I AM FEMALE** and is not a selfship either.
 
 I don’t have any ill intentions regarding either version of the character; I’m not into that kind of stuff—it actually grosses me out. Pip has been an important part of my life ever since I discovered the character; he’s helped me through some horrible personal experiences from my past, like depression, etc. So, before you start trashing me, Pip means everything to me.
 
