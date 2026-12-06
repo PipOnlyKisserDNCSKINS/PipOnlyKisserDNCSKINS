@@ -20,3 +20,5 @@ It comes from the Japanese word *yume* (dream) and is derived from terms like *y
 
 Thanks for understanding! ♡
 </details>
+<img width="2888" height="2894" alt="image" src="https://github.com/user-attachments/assets/682c28ef-43db-4b7c-b863-41737879a7fb" />
+
