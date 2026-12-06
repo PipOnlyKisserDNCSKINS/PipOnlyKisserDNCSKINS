@@ -1,7 +1,7 @@
 
 <img width="2888" height="3017" alt="image" src="https://github.com/user-attachments/assets/fd4ec923-a7ca-46c4-940d-25d984984b61" />
 <details>
-<summary><b>⚠️ READ THIS FIRST BEFORE HATING PLS!!!</b> (toca aquí para leer)</summary>
+<summary><b>⚠️ READ THIS FIRST BEFORE HATING PLS!!!</b> </summary>
 
 If you’re curious about why I engage in "yumeship" with Pip, please read this. I love Pip—both the original version and the Hellpark version. And yes, I know I’m 20, but **MY OC IS NOT ME** and **IS NOT A YUMESONA**; he is a completely different person, and he’s the same age as Pip. **WE ARE NOT THE SAME**—please don’t compare us. **MY OC IS MALE, AND I AM FEMALE**.
 
