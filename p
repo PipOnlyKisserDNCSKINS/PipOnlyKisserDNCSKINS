@@ -1,1 +1,0 @@
-https://media.discordapp.net/attachments/866759074812526602/1581155959970078801/image.gif?ex=6b1e15bd&is=6b1cc43d&hm=e84992a9fcdc568bb2910eefacb6f86f24499a791573baaa2b5400f57440117c
