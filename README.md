@@ -1,5 +1,20 @@
 <img width="1280" height="450" alt="image" src="https://github.com/user-attachments/assets/fa2faca9-a65f-438e-93ec-61f10fe2b3af" />
 <img src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image%20(1).gif" width="900" />
+<details>
+<summary>🎀 ✨ <b>things to know abt me in ponytown!</b> ✨ 🎀</summary>
+
+<br>
+
+<p align="center">
+🌸 almost always in the south park area, rarely in other zones. saying hi is totally fine! 🌸<br><br>
+💕 cuddles + hide are totally ok! 💕<br><br>
+🌙 almost always alone or offtab → whisper me if you wanna interact 🌙<br><br>
+🗣️ i speak spanish (as mentioned before), sorry if i don’t express myself well! 🗣️<br><br>
+🎀 if you see me with friends, please don’t bother 🎀<br><br>
+💗 if you see me alone, feel free to interact :,3 i’m waiting for people who wanna talk 💗
+</p>
+
+</details>
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
 
 
