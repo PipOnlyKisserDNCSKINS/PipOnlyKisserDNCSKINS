@@ -38,8 +38,5 @@
 </p>
 <p align="center">
  <p align="center">
-  <a href="https://www.youtube.com/watch?v=yEQfTUPvcrc">
-    <img width="500" src="https://img.youtube.com/vi/yEQfTUPvcrc/maxresdefault.jpg" alt="YouTube Video" />
-  </a>
-</p>
+[![Video](https://img.youtube.com/vi/yEQfTUPvcrc/maxresdefault.jpg)](https://www.youtube.com/watch?v=yEQfTUPvcrc)
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
