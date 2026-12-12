@@ -35,5 +35,7 @@
 </table>
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
 
-
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=PiPMusaDNCSKINS&label=piplings&color=ff69b4&style=for-the-badge" alt="piplings" />
+</p>
 
