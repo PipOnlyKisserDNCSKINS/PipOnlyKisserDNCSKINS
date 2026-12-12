@@ -12,6 +12,7 @@
 🗣️ i speak spanish (as mentioned before), sorry if i don’t express myself well! 🗣️<br><br>
 🎀 if you see me with friends, please don’t bother 🎀<br><br>
 💗 if you see me alone, feel free to interact :,3 i’m waiting for people who wanna talk 💗
+💗 any ships interactions are fine!im a multishipper so dw :D!
 </p>
 
 </details>
