@@ -11,9 +11,9 @@
 🌙 almost always alone or offtab → whisper me if you wanna interact 🌙<br><br>
 🗣️ i speak spanish (as mentioned before), sorry if i don’t express myself well! 🗣️<br><br>
 🎀 if you see me with friends, please don’t bother 🎀<br><br>
-💗 if you see me alone, feel free to interact :,3 i’m waiting for people who wanna talk 💗
-  
-💗 any ships interactions are fine!im a multishipper so dw :D!
+💗 if you see me alone, feel free to interact :,3 i’m waiting for people who wanna talk 💗<br><br>
+💘 any ships interactions are fine! i’m a multishipper so dw :D! 💘<br><br>
+🎭 you’ll probably see me in roleplays 🎭
 </p>
 
 </details>
