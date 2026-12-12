@@ -17,6 +17,18 @@
 </p>
 
 </details>
+
+<p align="center">
+  <img width="250" src="URL_DEL_PERSONAJE_IZQUIERDA" alt="Left" align="left" />
+  
+  <a href="https://colormytree.me/2026/01M8WFSKRFXX2KZE48TH6MMRDA">
+    <b>please color my tree!! thank you</b>
+  </a>
+  
+  <img width="250" src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/pony-town-christmas%20terrance_oc_color🎄-boop-sit-padded-toy361-6x.gif" alt="Right" align="right" />
+</p>
+
+<br clear="all">
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
 
 
