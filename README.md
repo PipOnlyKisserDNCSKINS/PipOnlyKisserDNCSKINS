@@ -23,7 +23,7 @@
 <font color="#8500FF">socials</font>
 <font color="#7A00E6">in</font>
 <font color="#6F00CC">tik</font>
-<font color="#6400B3">tok:@minstacrow!,</font>
+<font color="#6400B3">tok:@minstacroww!,</font>
 <font color="#590099">i</font>
 <font color="#4E0080">love</font>
 <font color="#430066">hellpark</font>
