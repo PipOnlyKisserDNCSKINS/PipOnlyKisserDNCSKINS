@@ -1,7 +1,7 @@
 <img width="1280" height="450" alt="image" src="https://github.com/user-attachments/assets/fa2faca9-a65f-438e-93ec-61f10fe2b3af" />
 <img src="https://github.com/PiPMusaDNCSKINS/PiPMusaDNCSKINS/raw/main/image%20(1).gif" width="900" />
 <details>
-<summary>🎀 ✨ <b>things to know abt me in ponytown!</b> ✨ 🎀</summary>
+<summary align="center">🎀 ✨ <b>things to know abt me in ponytown!</b> ✨ 🎀</summary>
 
 <br>
 
