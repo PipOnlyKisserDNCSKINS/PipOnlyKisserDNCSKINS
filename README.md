@@ -2,7 +2,7 @@
 <img width="220" alt="Pony" src="https://media.discordapp.net/attachments/866759074812526602/1581141998738341949/pony-town-pip-kiss-sit-padded-ponyplush-6x.gif?ex=6b1e08bc&is=6b1cb73c&hm=4811130cb281c3303049b2654a47639f19b3113f80e4c83143e2ace74abed764" align="left" />
 
 <img width="300" alt="Lazo" src="https://img.glittergfx.com/dividers/misc/6MjT-purple-divider.gif" align="right" /><br>
-<img width="300" alt="Lazo" src="https://img.glittergfx.com/dividers/misc/6MjT-purple-divider.gif" align="right" /><br>
+
 <img width="300" alt="Lazo" src="https://img.glittergfx.com/dividers/misc/6MjT-purple-divider.gif" align="right" />
 
 <br clear="all">
