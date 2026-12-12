@@ -37,5 +37,9 @@
   <img src="https://komarev.com/ghpvc/?username=PiPMusaDNCSKINS&label=piplings&color=ff69b4&style=for-the-badge" alt="piplings" />
 </p>
 <p align="center">
- https://www.youtube.com/watch?v=yEQfTUPvcrc&list=RDyEQfTUPvcrc&start_radio=1
+ <p align="center">
+  <a href="https://www.youtube.com/watch?v=yEQfTUPvcrc">
+    <img width="500" src="https://img.youtube.com/vi/yEQfTUPvcrc/maxresdefault.jpg" alt="YouTube Video" />
+  </a>
+</p>
 <img width="1000" height="336" alt="image" src="https://github.com/user-attachments/assets/1b4d05b5-d6bb-4e4c-9e74-336e2b6bf3b9" />
